@@ -1,0 +1,4001 @@
+user_id,customer_fit_score,customer_fit_segment
+U100000,15,low
+U100001,67,good
+U100002,94,very good
+U100003,29,low
+U100004,44,medium
+U100005,35,medium
+U100006,97,very good
+U100007,69,good
+U100008,81,very good
+U100009,39,medium
+U100010,94,very good
+U100011,46,medium
+U100012,80,very good
+U100013,93,very good
+U100014,77,good
+U100015,33,low
+U100016,74,good
+U100017,27,low
+U100018,33,low
+U100019,86,very good
+U100020,61,good
+U100021,6,low
+U100022,74,good
+U100023,15,low
+U100024,11,low
+U100025,22,low
+U100026,48,medium
+U100027,42,medium
+U100028,48,medium
+U100029,80,very good
+U100030,23,low
+U100031,59,medium
+U100032,35,medium
+U100033,61,good
+U100034,47,medium
+U100035,36,medium
+U100036,17,low
+U100037,21,low
+U100038,93,very good
+U100039,59,medium
+U100040,54,medium
+U100041,71,good
+U100042,70,good
+U100043,10,low
+U100044,62,good
+U100045,27,low
+U100046,92,very good
+U100047,97,very good
+U100048,68,good
+U100049,38,medium
+U100050,57,medium
+U100051,85,very good
+U100052,43,medium
+U100053,15,low
+U100054,45,medium
+U100055,69,good
+U100056,10,low
+U100057,70,good
+U100058,8,low
+U100059,19,low
+U100060,34,low
+U100061,22,low
+U100062,71,good
+U100063,36,medium
+U100064,40,medium
+U100065,5,low
+U100066,92,very good
+U100067,12,low
+U100068,57,medium
+U100069,89,very good
+U100070,32,low
+U100071,50,medium
+U100072,54,medium
+U100073,31,low
+U100074,25,low
+U100075,50,medium
+U100076,46,medium
+U100077,33,low
+U100078,64,good
+U100079,33,low
+U100080,77,good
+U100081,40,medium
+U100082,73,good
+U100083,38,medium
+U100084,70,good
+U100085,10,low
+U100086,62,good
+U100087,45,medium
+U100088,49,medium
+U100089,45,medium
+U100090,73,good
+U100091,61,good
+U100092,94,very good
+U100093,88,very good
+U100094,18,low
+U100095,39,medium
+U100096,81,very good
+U100097,51,medium
+U100098,92,very good
+U100099,79,good
+U100100,25,low
+U100101,43,medium
+U100102,38,medium
+U100103,2,low
+U100104,57,medium
+U100105,83,very good
+U100106,54,medium
+U100107,31,low
+U100108,37,medium
+U100109,53,medium
+U100110,91,very good
+U100111,76,good
+U100112,37,medium
+U100113,50,medium
+U100114,69,good
+U100115,8,low
+U100116,50,medium
+U100117,24,low
+U100118,42,medium
+U100119,13,low
+U100120,59,medium
+U100121,42,medium
+U100122,31,low
+U100123,59,medium
+U100124,66,good
+U100125,90,very good
+U100126,80,very good
+U100127,55,medium
+U100128,92,very good
+U100129,68,good
+U100130,61,good
+U100131,98,very good
+U100132,7,low
+U100133,19,low
+U100134,62,good
+U100135,60,good
+U100136,82,very good
+U100137,94,very good
+U100138,25,low
+U100139,7,low
+U100140,46,medium
+U100141,40,medium
+U100142,61,good
+U100143,96,very good
+U100144,74,good
+U100145,15,low
+U100146,46,medium
+U100147,37,medium
+U100148,32,low
+U100149,68,good
+U100150,11,low
+U100151,43,medium
+U100152,85,very good
+U100153,15,low
+U100154,45,medium
+U100155,26,low
+U100156,90,very good
+U100157,83,very good
+U100158,72,good
+U100159,90,very good
+U100160,46,medium
+U100161,81,very good
+U100162,86,very good
+U100163,61,good
+U100164,3,low
+U100165,45,medium
+U100166,57,medium
+U100167,90,very good
+U100168,39,medium
+U100169,85,very good
+U100170,60,good
+U100171,39,medium
+U100172,74,good
+U100173,40,medium
+U100174,30,low
+U100175,73,good
+U100176,67,good
+U100177,23,low
+U100178,53,medium
+U100179,47,medium
+U100180,69,good
+U100181,19,low
+U100182,2,low
+U100183,72,good
+U100184,81,very good
+U100185,41,medium
+U100186,50,medium
+U100187,59,medium
+U100188,95,very good
+U100189,56,medium
+U100190,5,low
+U100191,81,very good
+U100192,88,very good
+U100193,88,very good
+U100194,94,very good
+U100195,54,medium
+U100196,45,medium
+U100197,70,good
+U100198,85,very good
+U100199,85,very good
+U100200,72,good
+U100201,22,low
+U100202,9,low
+U100203,76,good
+U100204,83,very good
+U100205,58,medium
+U100206,61,good
+U100207,75,good
+U100208,34,low
+U100209,12,low
+U100210,25,low
+U100211,53,medium
+U100212,4,low
+U100213,77,good
+U100214,34,low
+U100215,68,good
+U100216,89,very good
+U100217,10,low
+U100218,16,low
+U100219,35,medium
+U100220,57,medium
+U100221,67,good
+U100222,94,very good
+U100223,83,very good
+U100224,20,low
+U100225,90,very good
+U100226,51,medium
+U100227,45,medium
+U100228,88,very good
+U100229,40,medium
+U100230,90,very good
+U100231,37,medium
+U100232,65,good
+U100233,21,low
+U100234,18,low
+U100235,32,low
+U100236,92,very good
+U100237,80,very good
+U100238,24,low
+U100239,45,medium
+U100240,38,medium
+U100241,27,low
+U100242,80,very good
+U100243,17,low
+U100244,62,good
+U100245,69,good
+U100246,86,very good
+U100247,67,good
+U100248,76,good
+U100249,34,low
+U100250,41,medium
+U100251,58,medium
+U100252,52,medium
+U100253,29,low
+U100254,28,low
+U100255,87,very good
+U100256,39,medium
+U100257,61,good
+U100258,59,medium
+U100259,85,very good
+U100260,35,medium
+U100261,7,low
+U100262,40,medium
+U100263,23,low
+U100264,48,medium
+U100265,8,low
+U100266,87,very good
+U100267,39,medium
+U100268,74,good
+U100269,17,low
+U100270,72,good
+U100271,75,good
+U100272,88,very good
+U100273,8,low
+U100274,23,low
+U100275,79,good
+U100276,32,low
+U100277,50,medium
+U100278,13,low
+U100279,40,medium
+U100280,60,good
+U100281,20,low
+U100282,70,good
+U100283,47,medium
+U100284,41,medium
+U100285,66,good
+U100286,21,low
+U100287,54,medium
+U100288,50,medium
+U100289,11,low
+U100290,25,low
+U100291,40,medium
+U100292,82,very good
+U100293,82,very good
+U100294,65,good
+U100295,26,low
+U100296,5,low
+U100297,69,good
+U100298,17,low
+U100299,34,low
+U100300,26,low
+U100301,67,good
+U100302,80,very good
+U100303,34,low
+U100304,85,very good
+U100305,33,low
+U100306,22,low
+U100307,71,good
+U100308,37,medium
+U100309,12,low
+U100310,10,low
+U100311,10,low
+U100312,82,very good
+U100313,26,low
+U100314,81,very good
+U100315,27,low
+U100316,87,very good
+U100317,84,very good
+U100318,79,good
+U100319,27,low
+U100320,77,good
+U100321,73,good
+U100322,26,low
+U100323,60,good
+U100324,59,medium
+U100325,26,low
+U100326,12,low
+U100327,43,medium
+U100328,76,good
+U100329,25,low
+U100330,28,low
+U100331,57,medium
+U100332,21,low
+U100333,37,medium
+U100334,24,low
+U100335,23,low
+U100336,15,low
+U100337,89,very good
+U100338,52,medium
+U100339,47,medium
+U100340,24,low
+U100341,17,low
+U100342,26,low
+U100343,58,medium
+U100344,36,medium
+U100345,70,good
+U100346,17,low
+U100347,16,low
+U100348,95,very good
+U100349,77,good
+U100350,23,low
+U100351,19,low
+U100352,80,very good
+U100353,27,low
+U100354,95,very good
+U100355,82,very good
+U100356,29,low
+U100357,73,good
+U100358,13,low
+U100359,53,medium
+U100360,41,medium
+U100361,56,medium
+U100362,97,very good
+U100363,65,good
+U100364,18,low
+U100365,87,very good
+U100366,75,good
+U100367,97,very good
+U100368,94,very good
+U100369,89,very good
+U100370,23,low
+U100371,69,good
+U100372,88,very good
+U100373,28,low
+U100374,17,low
+U100375,56,medium
+U100376,25,low
+U100377,17,low
+U100378,86,very good
+U100379,45,medium
+U100380,20,low
+U100381,18,low
+U100382,88,very good
+U100383,23,low
+U100384,30,low
+U100385,26,low
+U100386,62,good
+U100387,48,medium
+U100388,56,medium
+U100389,50,medium
+U100390,80,very good
+U100391,59,medium
+U100392,60,good
+U100393,97,very good
+U100394,84,very good
+U100395,65,good
+U100396,55,medium
+U100397,44,medium
+U100398,20,low
+U100399,23,low
+U100400,35,medium
+U100401,47,medium
+U100402,83,very good
+U100403,13,low
+U100404,87,very good
+U100405,67,good
+U100406,18,low
+U100407,78,good
+U100408,86,very good
+U100409,36,medium
+U100410,23,low
+U100411,24,low
+U100412,38,medium
+U100413,86,very good
+U100414,79,good
+U100415,53,medium
+U100416,76,good
+U100417,89,very good
+U100418,20,low
+U100419,10,low
+U100420,91,very good
+U100421,82,very good
+U100422,74,good
+U100423,69,good
+U100424,10,low
+U100425,50,medium
+U100426,34,low
+U100427,22,low
+U100428,54,medium
+U100429,77,good
+U100430,7,low
+U100431,82,very good
+U100432,49,medium
+U100433,67,good
+U100434,28,low
+U100435,20,low
+U100436,25,low
+U100437,74,good
+U100438,13,low
+U100439,82,very good
+U100440,60,good
+U100441,55,medium
+U100442,9,low
+U100443,4,low
+U100444,72,good
+U100445,63,good
+U100446,62,good
+U100447,53,medium
+U100448,75,good
+U100449,63,good
+U100450,82,very good
+U100451,80,very good
+U100452,36,medium
+U100453,65,good
+U100454,90,very good
+U100455,44,medium
+U100456,77,good
+U100457,23,low
+U100458,72,good
+U100459,47,medium
+U100460,11,low
+U100461,58,medium
+U100462,66,good
+U100463,34,low
+U100464,84,very good
+U100465,18,low
+U100466,8,low
+U100467,14,low
+U100468,35,medium
+U100469,48,medium
+U100470,61,good
+U100471,78,good
+U100472,31,low
+U100473,47,medium
+U100474,80,very good
+U100475,68,good
+U100476,10,low
+U100477,78,good
+U100478,21,low
+U100479,9,low
+U100480,38,medium
+U100481,53,medium
+U100482,57,medium
+U100483,34,low
+U100484,69,good
+U100485,47,medium
+U100486,16,low
+U100487,83,very good
+U100488,64,good
+U100489,24,low
+U100490,5,low
+U100491,92,very good
+U100492,66,good
+U100493,80,very good
+U100494,3,low
+U100495,82,very good
+U100496,89,very good
+U100497,29,low
+U100498,57,medium
+U100499,92,very good
+U100500,51,medium
+U100501,87,very good
+U100502,40,medium
+U100503,2,low
+U100504,68,good
+U100505,87,very good
+U100506,46,medium
+U100507,22,low
+U100508,70,good
+U100509,89,very good
+U100510,92,very good
+U100511,86,very good
+U100512,38,medium
+U100513,92,very good
+U100514,72,good
+U100515,36,medium
+U100516,48,medium
+U100517,61,good
+U100518,26,low
+U100519,49,medium
+U100520,39,medium
+U100521,29,low
+U100522,20,low
+U100523,82,very good
+U100524,9,low
+U100525,55,medium
+U100526,10,low
+U100527,19,low
+U100528,33,low
+U100529,46,medium
+U100530,19,low
+U100531,24,low
+U100532,49,medium
+U100533,33,low
+U100534,17,low
+U100535,80,very good
+U100536,55,medium
+U100537,89,very good
+U100538,85,very good
+U100539,77,good
+U100540,49,medium
+U100541,91,very good
+U100542,70,good
+U100543,93,very good
+U100544,26,low
+U100545,46,medium
+U100546,43,medium
+U100547,68,good
+U100548,35,medium
+U100549,26,low
+U100550,12,low
+U100551,45,medium
+U100552,9,low
+U100553,27,low
+U100554,68,good
+U100555,57,medium
+U100556,4,low
+U100557,79,good
+U100558,5,low
+U100559,67,good
+U100560,58,medium
+U100561,89,very good
+U100562,79,good
+U100563,85,very good
+U100564,70,good
+U100565,61,good
+U100566,83,very good
+U100567,64,good
+U100568,30,low
+U100569,6,low
+U100570,84,very good
+U100571,39,medium
+U100572,63,good
+U100573,40,medium
+U100574,53,medium
+U100575,62,good
+U100576,66,good
+U100577,10,low
+U100578,27,low
+U100579,13,low
+U100580,53,medium
+U100581,80,very good
+U100582,49,medium
+U100583,65,good
+U100584,87,very good
+U100585,47,medium
+U100586,86,very good
+U100587,31,low
+U100588,44,medium
+U100589,36,medium
+U100590,85,very good
+U100591,16,low
+U100592,48,medium
+U100593,68,good
+U100594,30,low
+U100595,15,low
+U100596,17,low
+U100597,37,medium
+U100598,39,medium
+U100599,10,low
+U100600,62,good
+U100601,79,good
+U100602,69,good
+U100603,94,very good
+U100604,85,very good
+U100605,79,good
+U100606,15,low
+U100607,52,medium
+U100608,82,very good
+U100609,97,very good
+U100610,17,low
+U100611,73,good
+U100612,73,good
+U100613,51,medium
+U100614,70,good
+U100615,45,medium
+U100616,32,low
+U100617,10,low
+U100618,9,low
+U100619,70,good
+U100620,4,low
+U100621,24,low
+U100622,97,very good
+U100623,22,low
+U100624,80,very good
+U100625,59,medium
+U100626,98,very good
+U100627,81,very good
+U100628,76,good
+U100629,56,medium
+U100630,62,good
+U100631,37,medium
+U100632,5,low
+U100633,85,very good
+U100634,8,low
+U100635,48,medium
+U100636,67,good
+U100637,60,good
+U100638,7,low
+U100639,84,very good
+U100640,43,medium
+U100641,26,low
+U100642,78,good
+U100643,5,low
+U100644,53,medium
+U100645,14,low
+U100646,57,medium
+U100647,85,very good
+U100648,74,good
+U100649,9,low
+U100650,63,good
+U100651,30,low
+U100652,83,very good
+U100653,75,good
+U100654,26,low
+U100655,38,medium
+U100656,97,very good
+U100657,30,low
+U100658,53,medium
+U100659,36,medium
+U100660,13,low
+U100661,18,low
+U100662,69,good
+U100663,5,low
+U100664,30,low
+U100665,51,medium
+U100666,3,low
+U100667,85,very good
+U100668,42,medium
+U100669,10,low
+U100670,29,low
+U100671,28,low
+U100672,79,good
+U100673,68,good
+U100674,88,very good
+U100675,46,medium
+U100676,33,low
+U100677,30,low
+U100678,47,medium
+U100679,34,low
+U100680,85,very good
+U100681,4,low
+U100682,96,very good
+U100683,44,medium
+U100684,40,medium
+U100685,74,good
+U100686,8,low
+U100687,9,low
+U100688,85,very good
+U100689,68,good
+U100690,11,low
+U100691,43,medium
+U100692,10,low
+U100693,2,low
+U100694,10,low
+U100695,46,medium
+U100696,20,low
+U100697,84,very good
+U100698,60,good
+U100699,32,low
+U100700,85,very good
+U100701,83,very good
+U100702,75,good
+U100703,32,low
+U100704,21,low
+U100705,57,medium
+U100706,13,low
+U100707,67,good
+U100708,79,good
+U100709,54,medium
+U100710,18,low
+U100711,28,low
+U100712,81,very good
+U100713,67,good
+U100714,41,medium
+U100715,3,low
+U100716,65,good
+U100717,3,low
+U100718,59,medium
+U100719,53,medium
+U100720,88,very good
+U100721,32,low
+U100722,60,good
+U100723,43,medium
+U100724,26,low
+U100725,68,good
+U100726,65,good
+U100727,20,low
+U100728,95,very good
+U100729,49,medium
+U100730,60,good
+U100731,58,medium
+U100732,9,low
+U100733,23,low
+U100734,70,good
+U100735,33,low
+U100736,85,very good
+U100737,71,good
+U100738,20,low
+U100739,88,very good
+U100740,73,good
+U100741,9,low
+U100742,67,good
+U100743,85,very good
+U100744,92,very good
+U100745,79,good
+U100746,43,medium
+U100747,69,good
+U100748,89,very good
+U100749,87,very good
+U100750,48,medium
+U100751,44,medium
+U100752,33,low
+U100753,85,very good
+U100754,9,low
+U100755,68,good
+U100756,3,low
+U100757,56,medium
+U100758,17,low
+U100759,49,medium
+U100760,30,low
+U100761,27,low
+U100762,54,medium
+U100763,30,low
+U100764,36,medium
+U100765,22,low
+U100766,10,low
+U100767,64,good
+U100768,7,low
+U100769,36,medium
+U100770,27,low
+U100771,79,good
+U100772,13,low
+U100773,59,medium
+U100774,74,good
+U100775,18,low
+U100776,74,good
+U100777,64,good
+U100778,73,good
+U100779,27,low
+U100780,63,good
+U100781,75,good
+U100782,75,good
+U100783,84,very good
+U100784,25,low
+U100785,53,medium
+U100786,81,very good
+U100787,78,good
+U100788,65,good
+U100789,47,medium
+U100790,35,medium
+U100791,64,good
+U100792,84,very good
+U100793,78,good
+U100794,53,medium
+U100795,75,good
+U100796,56,medium
+U100797,33,low
+U100798,79,good
+U100799,70,good
+U100800,16,low
+U100801,73,good
+U100802,60,good
+U100803,43,medium
+U100804,16,low
+U100805,65,good
+U100806,73,good
+U100807,25,low
+U100808,55,medium
+U100809,15,low
+U100810,84,very good
+U100811,31,low
+U100812,89,very good
+U100813,32,low
+U100814,42,medium
+U100815,38,medium
+U100816,94,very good
+U100817,83,very good
+U100818,66,good
+U100819,9,low
+U100820,45,medium
+U100821,61,good
+U100822,48,medium
+U100823,12,low
+U100824,15,low
+U100825,90,very good
+U100826,76,good
+U100827,17,low
+U100828,84,very good
+U100829,89,very good
+U100830,79,good
+U100831,92,very good
+U100832,83,very good
+U100833,7,low
+U100834,88,very good
+U100835,63,good
+U100836,61,good
+U100837,91,very good
+U100838,74,good
+U100839,4,low
+U100840,37,medium
+U100841,41,medium
+U100842,47,medium
+U100843,56,medium
+U100844,34,low
+U100845,50,medium
+U100846,61,good
+U100847,35,medium
+U100848,40,medium
+U100849,40,medium
+U100850,51,medium
+U100851,83,very good
+U100852,57,medium
+U100853,17,low
+U100854,76,good
+U100855,11,low
+U100856,75,good
+U100857,19,low
+U100858,37,medium
+U100859,22,low
+U100860,44,medium
+U100861,69,good
+U100862,40,medium
+U100863,32,low
+U100864,36,medium
+U100865,21,low
+U100866,56,medium
+U100867,32,low
+U100868,23,low
+U100869,47,medium
+U100870,78,good
+U100871,94,very good
+U100872,72,good
+U100873,80,very good
+U100874,52,medium
+U100875,88,very good
+U100876,94,very good
+U100877,55,medium
+U100878,63,good
+U100879,90,very good
+U100880,25,low
+U100881,86,very good
+U100882,37,medium
+U100883,9,low
+U100884,81,very good
+U100885,70,good
+U100886,52,medium
+U100887,23,low
+U100888,88,very good
+U100889,65,good
+U100890,88,very good
+U100891,21,low
+U100892,42,medium
+U100893,83,very good
+U100894,59,medium
+U100895,75,good
+U100896,25,low
+U100897,27,low
+U100898,75,good
+U100899,66,good
+U100900,62,good
+U100901,50,medium
+U100902,28,low
+U100903,27,low
+U100904,40,medium
+U100905,17,low
+U100906,8,low
+U100907,7,low
+U100908,6,low
+U100909,53,medium
+U100910,46,medium
+U100911,60,good
+U100912,84,very good
+U100913,49,medium
+U100914,34,low
+U100915,9,low
+U100916,79,good
+U100917,66,good
+U100918,84,very good
+U100919,43,medium
+U100920,40,medium
+U100921,54,medium
+U100922,33,low
+U100923,25,low
+U100924,22,low
+U100925,75,good
+U100926,56,medium
+U100927,68,good
+U100928,18,low
+U100929,44,medium
+U100930,40,medium
+U100931,32,low
+U100932,88,very good
+U100933,27,low
+U100934,90,very good
+U100935,40,medium
+U100936,62,good
+U100937,36,medium
+U100938,92,very good
+U100939,32,low
+U100940,10,low
+U100941,94,very good
+U100942,87,very good
+U100943,51,medium
+U100944,77,good
+U100945,15,low
+U100946,11,low
+U100947,35,medium
+U100948,4,low
+U100949,14,low
+U100950,89,very good
+U100951,51,medium
+U100952,79,good
+U100953,13,low
+U100954,52,medium
+U100955,28,low
+U100956,42,medium
+U100957,52,medium
+U100958,90,very good
+U100959,3,low
+U100960,29,low
+U100961,27,low
+U100962,47,medium
+U100963,81,very good
+U100964,51,medium
+U100965,69,good
+U100966,90,very good
+U100967,51,medium
+U100968,94,very good
+U100969,88,very good
+U100970,77,good
+U100971,57,medium
+U100972,49,medium
+U100973,20,low
+U100974,60,good
+U100975,76,good
+U100976,12,low
+U100977,72,good
+U100978,91,very good
+U100979,40,medium
+U100980,26,low
+U100981,55,medium
+U100982,94,very good
+U100983,63,good
+U100984,81,very good
+U100985,79,good
+U100986,89,very good
+U100987,60,good
+U100988,53,medium
+U100989,81,very good
+U100990,74,good
+U100991,14,low
+U100992,50,medium
+U100993,67,good
+U100994,50,medium
+U100995,31,low
+U100996,61,good
+U100997,32,low
+U100998,8,low
+U100999,70,good
+U101000,16,low
+U101001,28,low
+U101002,70,good
+U101003,67,good
+U101004,18,low
+U101005,9,low
+U101006,7,low
+U101007,91,very good
+U101008,59,medium
+U101009,41,medium
+U101010,50,medium
+U101011,24,low
+U101012,92,very good
+U101013,87,very good
+U101014,16,low
+U101015,95,very good
+U101016,38,medium
+U101017,86,very good
+U101018,30,low
+U101019,74,good
+U101020,78,good
+U101021,84,very good
+U101022,78,good
+U101023,81,very good
+U101024,87,very good
+U101025,48,medium
+U101026,46,medium
+U101027,11,low
+U101028,79,good
+U101029,43,medium
+U101030,92,very good
+U101031,62,good
+U101032,29,low
+U101033,44,medium
+U101034,57,medium
+U101035,32,low
+U101036,72,good
+U101037,35,medium
+U101038,13,low
+U101039,73,good
+U101040,60,good
+U101041,14,low
+U101042,72,good
+U101043,61,good
+U101044,77,good
+U101045,25,low
+U101046,19,low
+U101047,54,medium
+U101048,29,low
+U101049,90,very good
+U101050,27,low
+U101051,83,very good
+U101052,46,medium
+U101053,53,medium
+U101054,83,very good
+U101055,77,good
+U101056,51,medium
+U101057,84,very good
+U101058,63,good
+U101059,54,medium
+U101060,53,medium
+U101061,96,very good
+U101062,46,medium
+U101063,71,good
+U101064,46,medium
+U101065,22,low
+U101066,78,good
+U101067,88,very good
+U101068,52,medium
+U101069,34,low
+U101070,36,medium
+U101071,72,good
+U101072,15,low
+U101073,82,very good
+U101074,3,low
+U101075,9,low
+U101076,35,medium
+U101077,62,good
+U101078,81,very good
+U101079,18,low
+U101080,18,low
+U101081,33,low
+U101082,16,low
+U101083,89,very good
+U101084,85,very good
+U101085,62,good
+U101086,32,low
+U101087,71,good
+U101088,46,medium
+U101089,6,low
+U101090,64,good
+U101091,36,medium
+U101092,2,low
+U101093,14,low
+U101094,95,very good
+U101095,88,very good
+U101096,62,good
+U101097,63,good
+U101098,61,good
+U101099,31,low
+U101100,14,low
+U101101,50,medium
+U101102,36,medium
+U101103,58,medium
+U101104,50,medium
+U101105,41,medium
+U101106,70,good
+U101107,52,medium
+U101108,46,medium
+U101109,34,low
+U101110,36,medium
+U101111,47,medium
+U101112,96,very good
+U101113,97,very good
+U101114,9,low
+U101115,15,low
+U101116,30,low
+U101117,87,very good
+U101118,52,medium
+U101119,64,good
+U101120,29,low
+U101121,60,good
+U101122,43,medium
+U101123,71,good
+U101124,43,medium
+U101125,52,medium
+U101126,64,good
+U101127,27,low
+U101128,17,low
+U101129,20,low
+U101130,78,good
+U101131,71,good
+U101132,89,very good
+U101133,26,low
+U101134,67,good
+U101135,71,good
+U101136,49,medium
+U101137,33,low
+U101138,83,very good
+U101139,77,good
+U101140,63,good
+U101141,88,very good
+U101142,7,low
+U101143,57,medium
+U101144,4,low
+U101145,41,medium
+U101146,93,very good
+U101147,81,very good
+U101148,10,low
+U101149,97,very good
+U101150,38,medium
+U101151,89,very good
+U101152,64,good
+U101153,50,medium
+U101154,19,low
+U101155,35,medium
+U101156,9,low
+U101157,39,medium
+U101158,45,medium
+U101159,38,medium
+U101160,19,low
+U101161,38,medium
+U101162,49,medium
+U101163,22,low
+U101164,50,medium
+U101165,25,low
+U101166,34,low
+U101167,72,good
+U101168,48,medium
+U101169,75,good
+U101170,51,medium
+U101171,77,good
+U101172,49,medium
+U101173,19,low
+U101174,24,low
+U101175,82,very good
+U101176,20,low
+U101177,11,low
+U101178,47,medium
+U101179,28,low
+U101180,11,low
+U101181,76,good
+U101182,60,good
+U101183,61,good
+U101184,94,very good
+U101185,68,good
+U101186,30,low
+U101187,32,low
+U101188,15,low
+U101189,32,low
+U101190,62,good
+U101191,43,medium
+U101192,74,good
+U101193,32,low
+U101194,26,low
+U101195,58,medium
+U101196,71,good
+U101197,9,low
+U101198,58,medium
+U101199,10,low
+U101200,42,medium
+U101201,10,low
+U101202,36,medium
+U101203,81,very good
+U101204,56,medium
+U101205,51,medium
+U101206,78,good
+U101207,87,very good
+U101208,83,very good
+U101209,96,very good
+U101210,85,very good
+U101211,53,medium
+U101212,94,very good
+U101213,76,good
+U101214,13,low
+U101215,54,medium
+U101216,21,low
+U101217,76,good
+U101218,5,low
+U101219,53,medium
+U101220,41,medium
+U101221,68,good
+U101222,79,good
+U101223,45,medium
+U101224,70,good
+U101225,39,medium
+U101226,59,medium
+U101227,73,good
+U101228,47,medium
+U101229,75,good
+U101230,50,medium
+U101231,72,good
+U101232,12,low
+U101233,43,medium
+U101234,61,good
+U101235,95,very good
+U101236,29,low
+U101237,63,good
+U101238,66,good
+U101239,18,low
+U101240,26,low
+U101241,58,medium
+U101242,15,low
+U101243,74,good
+U101244,91,very good
+U101245,91,very good
+U101246,32,low
+U101247,71,good
+U101248,24,low
+U101249,66,good
+U101250,21,low
+U101251,14,low
+U101252,64,good
+U101253,57,medium
+U101254,35,medium
+U101255,64,good
+U101256,58,medium
+U101257,21,low
+U101258,16,low
+U101259,26,low
+U101260,6,low
+U101261,54,medium
+U101262,58,medium
+U101263,42,medium
+U101264,25,low
+U101265,31,low
+U101266,24,low
+U101267,66,good
+U101268,28,low
+U101269,9,low
+U101270,3,low
+U101271,87,very good
+U101272,37,medium
+U101273,64,good
+U101274,64,good
+U101275,86,very good
+U101276,49,medium
+U101277,88,very good
+U101278,97,very good
+U101279,85,very good
+U101280,66,good
+U101281,32,low
+U101282,91,very good
+U101283,87,very good
+U101284,30,low
+U101285,25,low
+U101286,48,medium
+U101287,51,medium
+U101288,90,very good
+U101289,64,good
+U101290,64,good
+U101291,44,medium
+U101292,59,medium
+U101293,62,good
+U101294,96,very good
+U101295,5,low
+U101296,20,low
+U101297,40,medium
+U101298,18,low
+U101299,96,very good
+U101300,21,low
+U101301,25,low
+U101302,63,good
+U101303,81,very good
+U101304,52,medium
+U101305,73,good
+U101306,40,medium
+U101307,66,good
+U101308,63,good
+U101309,48,medium
+U101310,17,low
+U101311,77,good
+U101312,34,low
+U101313,83,very good
+U101314,37,medium
+U101315,74,good
+U101316,31,low
+U101317,28,low
+U101318,54,medium
+U101319,21,low
+U101320,85,very good
+U101321,69,good
+U101322,12,low
+U101323,19,low
+U101324,96,very good
+U101325,6,low
+U101326,31,low
+U101327,10,low
+U101328,72,good
+U101329,39,medium
+U101330,29,low
+U101331,37,medium
+U101332,39,medium
+U101333,85,very good
+U101334,31,low
+U101335,23,low
+U101336,80,very good
+U101337,62,good
+U101338,93,very good
+U101339,70,good
+U101340,48,medium
+U101341,24,low
+U101342,21,low
+U101343,54,medium
+U101344,26,low
+U101345,97,very good
+U101346,48,medium
+U101347,49,medium
+U101348,47,medium
+U101349,66,good
+U101350,26,low
+U101351,76,good
+U101352,81,very good
+U101353,84,very good
+U101354,68,good
+U101355,53,medium
+U101356,21,low
+U101357,45,medium
+U101358,60,good
+U101359,76,good
+U101360,91,very good
+U101361,27,low
+U101362,17,low
+U101363,57,medium
+U101364,74,good
+U101365,93,very good
+U101366,88,very good
+U101367,25,low
+U101368,51,medium
+U101369,81,very good
+U101370,27,low
+U101371,10,low
+U101372,48,medium
+U101373,7,low
+U101374,69,good
+U101375,65,good
+U101376,93,very good
+U101377,38,medium
+U101378,32,low
+U101379,26,low
+U101380,27,low
+U101381,39,medium
+U101382,11,low
+U101383,76,good
+U101384,58,medium
+U101385,70,good
+U101386,34,low
+U101387,11,low
+U101388,63,good
+U101389,59,medium
+U101390,63,good
+U101391,33,low
+U101392,13,low
+U101393,41,medium
+U101394,3,low
+U101395,7,low
+U101396,70,good
+U101397,21,low
+U101398,81,very good
+U101399,17,low
+U101400,61,good
+U101401,66,good
+U101402,69,good
+U101403,12,low
+U101404,11,low
+U101405,96,very good
+U101406,24,low
+U101407,54,medium
+U101408,43,medium
+U101409,21,low
+U101410,93,very good
+U101411,39,medium
+U101412,91,very good
+U101413,91,very good
+U101414,28,low
+U101415,19,low
+U101416,67,good
+U101417,40,medium
+U101418,50,medium
+U101419,20,low
+U101420,33,low
+U101421,53,medium
+U101422,61,good
+U101423,64,good
+U101424,46,medium
+U101425,42,medium
+U101426,68,good
+U101427,25,low
+U101428,16,low
+U101429,77,good
+U101430,68,good
+U101431,90,very good
+U101432,35,medium
+U101433,85,very good
+U101434,29,low
+U101435,29,low
+U101436,68,good
+U101437,39,medium
+U101438,94,very good
+U101439,49,medium
+U101440,26,low
+U101441,81,very good
+U101442,45,medium
+U101443,47,medium
+U101444,9,low
+U101445,58,medium
+U101446,41,medium
+U101447,32,low
+U101448,91,very good
+U101449,74,good
+U101450,54,medium
+U101451,43,medium
+U101452,88,very good
+U101453,45,medium
+U101454,24,low
+U101455,91,very good
+U101456,19,low
+U101457,24,low
+U101458,78,good
+U101459,74,good
+U101460,63,good
+U101461,73,good
+U101462,86,very good
+U101463,34,low
+U101464,76,good
+U101465,39,medium
+U101466,74,good
+U101467,41,medium
+U101468,21,low
+U101469,15,low
+U101470,28,low
+U101471,25,low
+U101472,36,medium
+U101473,89,very good
+U101474,66,good
+U101475,75,good
+U101476,33,low
+U101477,15,low
+U101478,8,low
+U101479,40,medium
+U101480,65,good
+U101481,23,low
+U101482,82,very good
+U101483,22,low
+U101484,38,medium
+U101485,53,medium
+U101486,35,medium
+U101487,84,very good
+U101488,43,medium
+U101489,96,very good
+U101490,53,medium
+U101491,20,low
+U101492,29,low
+U101493,46,medium
+U101494,9,low
+U101495,39,medium
+U101496,66,good
+U101497,29,low
+U101498,88,very good
+U101499,82,very good
+U101500,33,low
+U101501,94,very good
+U101502,48,medium
+U101503,93,very good
+U101504,58,medium
+U101505,86,very good
+U101506,95,very good
+U101507,20,low
+U101508,23,low
+U101509,77,good
+U101510,31,low
+U101511,70,good
+U101512,13,low
+U101513,55,medium
+U101514,7,low
+U101515,77,good
+U101516,62,good
+U101517,69,good
+U101518,46,medium
+U101519,61,good
+U101520,42,medium
+U101521,55,medium
+U101522,56,medium
+U101523,20,low
+U101524,73,good
+U101525,66,good
+U101526,37,medium
+U101527,78,good
+U101528,8,low
+U101529,61,good
+U101530,88,very good
+U101531,78,good
+U101532,33,low
+U101533,86,very good
+U101534,73,good
+U101535,29,low
+U101536,66,good
+U101537,14,low
+U101538,76,good
+U101539,83,very good
+U101540,19,low
+U101541,58,medium
+U101542,37,medium
+U101543,58,medium
+U101544,90,very good
+U101545,48,medium
+U101546,89,very good
+U101547,10,low
+U101548,79,good
+U101549,10,low
+U101550,24,low
+U101551,68,good
+U101552,51,medium
+U101553,62,good
+U101554,44,medium
+U101555,52,medium
+U101556,80,very good
+U101557,42,medium
+U101558,9,low
+U101559,65,good
+U101560,9,low
+U101561,74,good
+U101562,13,low
+U101563,83,very good
+U101564,14,low
+U101565,38,medium
+U101566,88,very good
+U101567,86,very good
+U101568,83,very good
+U101569,25,low
+U101570,34,low
+U101571,93,very good
+U101572,22,low
+U101573,81,very good
+U101574,73,good
+U101575,56,medium
+U101576,30,low
+U101577,42,medium
+U101578,74,good
+U101579,44,medium
+U101580,16,low
+U101581,7,low
+U101582,46,medium
+U101583,12,low
+U101584,30,low
+U101585,56,medium
+U101586,27,low
+U101587,42,medium
+U101588,63,good
+U101589,91,very good
+U101590,55,medium
+U101591,19,low
+U101592,27,low
+U101593,26,low
+U101594,92,very good
+U101595,17,low
+U101596,10,low
+U101597,10,low
+U101598,46,medium
+U101599,70,good
+U101600,20,low
+U101601,11,low
+U101602,54,medium
+U101603,51,medium
+U101604,1,low
+U101605,71,good
+U101606,22,low
+U101607,79,good
+U101608,39,medium
+U101609,26,low
+U101610,32,low
+U101611,34,low
+U101612,61,good
+U101613,18,low
+U101614,64,good
+U101615,57,medium
+U101616,95,very good
+U101617,24,low
+U101618,47,medium
+U101619,7,low
+U101620,92,very good
+U101621,60,good
+U101622,52,medium
+U101623,18,low
+U101624,12,low
+U101625,70,good
+U101626,27,low
+U101627,58,medium
+U101628,67,good
+U101629,35,medium
+U101630,52,medium
+U101631,51,medium
+U101632,3,low
+U101633,89,very good
+U101634,79,good
+U101635,82,very good
+U101636,36,medium
+U101637,12,low
+U101638,49,medium
+U101639,30,low
+U101640,25,low
+U101641,54,medium
+U101642,23,low
+U101643,25,low
+U101644,77,good
+U101645,26,low
+U101646,36,medium
+U101647,79,good
+U101648,65,good
+U101649,35,medium
+U101650,35,medium
+U101651,91,very good
+U101652,78,good
+U101653,29,low
+U101654,54,medium
+U101655,70,good
+U101656,21,low
+U101657,85,very good
+U101658,27,low
+U101659,81,very good
+U101660,78,good
+U101661,36,medium
+U101662,11,low
+U101663,50,medium
+U101664,42,medium
+U101665,73,good
+U101666,58,medium
+U101667,62,good
+U101668,56,medium
+U101669,79,good
+U101670,71,good
+U101671,23,low
+U101672,35,medium
+U101673,49,medium
+U101674,21,low
+U101675,23,low
+U101676,82,very good
+U101677,12,low
+U101678,74,good
+U101679,42,medium
+U101680,66,good
+U101681,71,good
+U101682,22,low
+U101683,54,medium
+U101684,35,medium
+U101685,33,low
+U101686,95,very good
+U101687,24,low
+U101688,14,low
+U101689,84,very good
+U101690,49,medium
+U101691,12,low
+U101692,32,low
+U101693,79,good
+U101694,77,good
+U101695,89,very good
+U101696,87,very good
+U101697,9,low
+U101698,48,medium
+U101699,52,medium
+U101700,26,low
+U101701,94,very good
+U101702,46,medium
+U101703,94,very good
+U101704,81,very good
+U101705,47,medium
+U101706,66,good
+U101707,81,very good
+U101708,57,medium
+U101709,30,low
+U101710,5,low
+U101711,44,medium
+U101712,40,medium
+U101713,81,very good
+U101714,18,low
+U101715,7,low
+U101716,18,low
+U101717,33,low
+U101718,90,very good
+U101719,30,low
+U101720,88,very good
+U101721,7,low
+U101722,12,low
+U101723,69,good
+U101724,44,medium
+U101725,38,medium
+U101726,21,low
+U101727,76,good
+U101728,96,very good
+U101729,91,very good
+U101730,11,low
+U101731,17,low
+U101732,39,medium
+U101733,82,very good
+U101734,25,low
+U101735,23,low
+U101736,46,medium
+U101737,73,good
+U101738,33,low
+U101739,32,low
+U101740,61,good
+U101741,60,good
+U101742,2,low
+U101743,66,good
+U101744,33,low
+U101745,43,medium
+U101746,83,very good
+U101747,33,low
+U101748,33,low
+U101749,6,low
+U101750,9,low
+U101751,88,very good
+U101752,59,medium
+U101753,31,low
+U101754,34,low
+U101755,15,low
+U101756,14,low
+U101757,18,low
+U101758,40,medium
+U101759,56,medium
+U101760,68,good
+U101761,84,very good
+U101762,41,medium
+U101763,54,medium
+U101764,70,good
+U101765,49,medium
+U101766,25,low
+U101767,86,very good
+U101768,64,good
+U101769,44,medium
+U101770,23,low
+U101771,22,low
+U101772,65,good
+U101773,46,medium
+U101774,79,good
+U101775,83,very good
+U101776,31,low
+U101777,40,medium
+U101778,74,good
+U101779,10,low
+U101780,23,low
+U101781,29,low
+U101782,55,medium
+U101783,43,medium
+U101784,41,medium
+U101785,5,low
+U101786,17,low
+U101787,20,low
+U101788,77,good
+U101789,74,good
+U101790,65,good
+U101791,92,very good
+U101792,79,good
+U101793,33,low
+U101794,81,very good
+U101795,49,medium
+U101796,50,medium
+U101797,27,low
+U101798,33,low
+U101799,91,very good
+U101800,59,medium
+U101801,15,low
+U101802,37,medium
+U101803,94,very good
+U101804,73,good
+U101805,77,good
+U101806,72,good
+U101807,31,low
+U101808,14,low
+U101809,57,medium
+U101810,73,good
+U101811,85,very good
+U101812,30,low
+U101813,71,good
+U101814,39,medium
+U101815,82,very good
+U101816,73,good
+U101817,57,medium
+U101818,20,low
+U101819,76,good
+U101820,78,good
+U101821,47,medium
+U101822,56,medium
+U101823,72,good
+U101824,44,medium
+U101825,76,good
+U101826,13,low
+U101827,82,very good
+U101828,3,low
+U101829,37,medium
+U101830,76,good
+U101831,29,low
+U101832,90,very good
+U101833,60,good
+U101834,27,low
+U101835,67,good
+U101836,28,low
+U101837,78,good
+U101838,72,good
+U101839,51,medium
+U101840,32,low
+U101841,40,medium
+U101842,51,medium
+U101843,38,medium
+U101844,92,very good
+U101845,40,medium
+U101846,66,good
+U101847,35,medium
+U101848,84,very good
+U101849,86,very good
+U101850,51,medium
+U101851,9,low
+U101852,90,very good
+U101853,47,medium
+U101854,87,very good
+U101855,55,medium
+U101856,66,good
+U101857,42,medium
+U101858,16,low
+U101859,68,good
+U101860,63,good
+U101861,82,very good
+U101862,65,good
+U101863,94,very good
+U101864,25,low
+U101865,50,medium
+U101866,52,medium
+U101867,29,low
+U101868,79,good
+U101869,87,very good
+U101870,64,good
+U101871,96,very good
+U101872,21,low
+U101873,59,medium
+U101874,16,low
+U101875,35,medium
+U101876,93,very good
+U101877,39,medium
+U101878,59,medium
+U101879,79,good
+U101880,35,medium
+U101881,40,medium
+U101882,51,medium
+U101883,64,good
+U101884,16,low
+U101885,79,good
+U101886,4,low
+U101887,55,medium
+U101888,9,low
+U101889,48,medium
+U101890,66,good
+U101891,69,good
+U101892,28,low
+U101893,77,good
+U101894,8,low
+U101895,97,very good
+U101896,23,low
+U101897,38,medium
+U101898,32,low
+U101899,63,good
+U101900,16,low
+U101901,81,very good
+U101902,67,good
+U101903,96,very good
+U101904,47,medium
+U101905,50,medium
+U101906,91,very good
+U101907,3,low
+U101908,61,good
+U101909,50,medium
+U101910,88,very good
+U101911,45,medium
+U101912,6,low
+U101913,17,low
+U101914,82,very good
+U101915,20,low
+U101916,45,medium
+U101917,49,medium
+U101918,16,low
+U101919,75,good
+U101920,68,good
+U101921,76,good
+U101922,7,low
+U101923,29,low
+U101924,32,low
+U101925,77,good
+U101926,84,very good
+U101927,7,low
+U101928,61,good
+U101929,66,good
+U101930,77,good
+U101931,38,medium
+U101932,21,low
+U101933,92,very good
+U101934,72,good
+U101935,23,low
+U101936,89,very good
+U101937,49,medium
+U101938,69,good
+U101939,38,medium
+U101940,32,low
+U101941,73,good
+U101942,21,low
+U101943,86,very good
+U101944,41,medium
+U101945,39,medium
+U101946,19,low
+U101947,52,medium
+U101948,15,low
+U101949,54,medium
+U101950,68,good
+U101951,44,medium
+U101952,6,low
+U101953,13,low
+U101954,8,low
+U101955,88,very good
+U101956,18,low
+U101957,12,low
+U101958,47,medium
+U101959,40,medium
+U101960,77,good
+U101961,80,very good
+U101962,79,good
+U101963,86,very good
+U101964,53,medium
+U101965,50,medium
+U101966,68,good
+U101967,13,low
+U101968,17,low
+U101969,70,good
+U101970,77,good
+U101971,85,very good
+U101972,78,good
+U101973,41,medium
+U101974,46,medium
+U101975,22,low
+U101976,37,medium
+U101977,83,very good
+U101978,72,good
+U101979,89,very good
+U101980,56,medium
+U101981,6,low
+U101982,45,medium
+U101983,58,medium
+U101984,13,low
+U101985,38,medium
+U101986,67,good
+U101987,57,medium
+U101988,35,medium
+U101989,2,low
+U101990,7,low
+U101991,72,good
+U101992,48,medium
+U101993,14,low
+U101994,43,medium
+U101995,54,medium
+U101996,85,very good
+U101997,57,medium
+U101998,67,good
+U101999,36,medium
+U102000,81,very good
+U102001,16,low
+U102002,11,low
+U102003,19,low
+U102004,40,medium
+U102005,88,very good
+U102006,92,very good
+U102007,16,low
+U102008,41,medium
+U102009,88,very good
+U102010,14,low
+U102011,32,low
+U102012,9,low
+U102013,51,medium
+U102014,63,good
+U102015,24,low
+U102016,22,low
+U102017,59,medium
+U102018,72,good
+U102019,96,very good
+U102020,51,medium
+U102021,61,good
+U102022,70,good
+U102023,9,low
+U102024,87,very good
+U102025,28,low
+U102026,83,very good
+U102027,78,good
+U102028,27,low
+U102029,47,medium
+U102030,93,very good
+U102031,45,medium
+U102032,21,low
+U102033,44,medium
+U102034,27,low
+U102035,62,good
+U102036,25,low
+U102037,26,low
+U102038,42,medium
+U102039,3,low
+U102040,90,very good
+U102041,60,good
+U102042,7,low
+U102043,15,low
+U102044,82,very good
+U102045,87,very good
+U102046,23,low
+U102047,39,medium
+U102048,93,very good
+U102049,80,very good
+U102050,11,low
+U102051,17,low
+U102052,83,very good
+U102053,71,good
+U102054,39,medium
+U102055,27,low
+U102056,95,very good
+U102057,65,good
+U102058,74,good
+U102059,12,low
+U102060,77,good
+U102061,41,medium
+U102062,91,very good
+U102063,53,medium
+U102064,49,medium
+U102065,80,very good
+U102066,39,medium
+U102067,86,very good
+U102068,22,low
+U102069,24,low
+U102070,23,low
+U102071,80,very good
+U102072,35,medium
+U102073,59,medium
+U102074,71,good
+U102075,44,medium
+U102076,42,medium
+U102077,49,medium
+U102078,15,low
+U102079,39,medium
+U102080,37,medium
+U102081,60,good
+U102082,85,very good
+U102083,93,very good
+U102084,85,very good
+U102085,8,low
+U102086,41,medium
+U102087,47,medium
+U102088,76,good
+U102089,51,medium
+U102090,30,low
+U102091,87,very good
+U102092,22,low
+U102093,12,low
+U102094,92,very good
+U102095,29,low
+U102096,34,low
+U102097,43,medium
+U102098,59,medium
+U102099,9,low
+U102100,70,good
+U102101,48,medium
+U102102,28,low
+U102103,35,medium
+U102104,15,low
+U102105,17,low
+U102106,53,medium
+U102107,40,medium
+U102108,40,medium
+U102109,95,very good
+U102110,69,good
+U102111,10,low
+U102112,76,good
+U102113,82,very good
+U102114,52,medium
+U102115,18,low
+U102116,53,medium
+U102117,7,low
+U102118,91,very good
+U102119,78,good
+U102120,47,medium
+U102121,92,very good
+U102122,87,very good
+U102123,20,low
+U102124,20,low
+U102125,69,good
+U102126,79,good
+U102127,50,medium
+U102128,60,good
+U102129,8,low
+U102130,36,medium
+U102131,62,good
+U102132,8,low
+U102133,20,low
+U102134,51,medium
+U102135,48,medium
+U102136,88,very good
+U102137,9,low
+U102138,16,low
+U102139,78,good
+U102140,39,medium
+U102141,53,medium
+U102142,59,medium
+U102143,93,very good
+U102144,74,good
+U102145,42,medium
+U102146,31,low
+U102147,40,medium
+U102148,30,low
+U102149,20,low
+U102150,44,medium
+U102151,49,medium
+U102152,54,medium
+U102153,7,low
+U102154,49,medium
+U102155,90,very good
+U102156,5,low
+U102157,75,good
+U102158,75,good
+U102159,81,very good
+U102160,31,low
+U102161,27,low
+U102162,48,medium
+U102163,52,medium
+U102164,15,low
+U102165,77,good
+U102166,62,good
+U102167,76,good
+U102168,30,low
+U102169,89,very good
+U102170,49,medium
+U102171,40,medium
+U102172,46,medium
+U102173,25,low
+U102174,92,very good
+U102175,50,medium
+U102176,80,very good
+U102177,48,medium
+U102178,58,medium
+U102179,26,low
+U102180,71,good
+U102181,59,medium
+U102182,73,good
+U102183,42,medium
+U102184,8,low
+U102185,35,medium
+U102186,65,good
+U102187,45,medium
+U102188,96,very good
+U102189,15,low
+U102190,30,low
+U102191,35,medium
+U102192,92,very good
+U102193,18,low
+U102194,29,low
+U102195,76,good
+U102196,86,very good
+U102197,30,low
+U102198,30,low
+U102199,39,medium
+U102200,33,low
+U102201,57,medium
+U102202,65,good
+U102203,72,good
+U102204,71,good
+U102205,50,medium
+U102206,88,very good
+U102207,29,low
+U102208,88,very good
+U102209,43,medium
+U102210,58,medium
+U102211,57,medium
+U102212,78,good
+U102213,61,good
+U102214,69,good
+U102215,63,good
+U102216,13,low
+U102217,67,good
+U102218,30,low
+U102219,21,low
+U102220,25,low
+U102221,41,medium
+U102222,29,low
+U102223,73,good
+U102224,38,medium
+U102225,55,medium
+U102226,91,very good
+U102227,74,good
+U102228,15,low
+U102229,97,very good
+U102230,22,low
+U102231,87,very good
+U102232,19,low
+U102233,62,good
+U102234,42,medium
+U102235,9,low
+U102236,59,medium
+U102237,71,good
+U102238,25,low
+U102239,82,very good
+U102240,63,good
+U102241,13,low
+U102242,85,very good
+U102243,8,low
+U102244,16,low
+U102245,38,medium
+U102246,7,low
+U102247,58,medium
+U102248,26,low
+U102249,89,very good
+U102250,17,low
+U102251,82,very good
+U102252,29,low
+U102253,7,low
+U102254,10,low
+U102255,56,medium
+U102256,65,good
+U102257,26,low
+U102258,16,low
+U102259,86,very good
+U102260,56,medium
+U102261,30,low
+U102262,60,good
+U102263,27,low
+U102264,93,very good
+U102265,25,low
+U102266,66,good
+U102267,47,medium
+U102268,69,good
+U102269,44,medium
+U102270,63,good
+U102271,90,very good
+U102272,43,medium
+U102273,5,low
+U102274,29,low
+U102275,23,low
+U102276,20,low
+U102277,23,low
+U102278,47,medium
+U102279,51,medium
+U102280,98,very good
+U102281,67,good
+U102282,28,low
+U102283,65,good
+U102284,32,low
+U102285,81,very good
+U102286,50,medium
+U102287,34,low
+U102288,24,low
+U102289,55,medium
+U102290,44,medium
+U102291,32,low
+U102292,18,low
+U102293,58,medium
+U102294,34,low
+U102295,35,medium
+U102296,19,low
+U102297,86,very good
+U102298,25,low
+U102299,41,medium
+U102300,13,low
+U102301,70,good
+U102302,15,low
+U102303,69,good
+U102304,82,very good
+U102305,84,very good
+U102306,48,medium
+U102307,55,medium
+U102308,42,medium
+U102309,83,very good
+U102310,21,low
+U102311,70,good
+U102312,87,very good
+U102313,82,very good
+U102314,33,low
+U102315,95,very good
+U102316,72,good
+U102317,20,low
+U102318,5,low
+U102319,60,good
+U102320,50,medium
+U102321,80,very good
+U102322,30,low
+U102323,69,good
+U102324,7,low
+U102325,51,medium
+U102326,53,medium
+U102327,88,very good
+U102328,6,low
+U102329,67,good
+U102330,50,medium
+U102331,49,medium
+U102332,93,very good
+U102333,68,good
+U102334,8,low
+U102335,50,medium
+U102336,32,low
+U102337,88,very good
+U102338,23,low
+U102339,35,medium
+U102340,85,very good
+U102341,57,medium
+U102342,62,good
+U102343,47,medium
+U102344,15,low
+U102345,54,medium
+U102346,54,medium
+U102347,79,good
+U102348,91,very good
+U102349,12,low
+U102350,44,medium
+U102351,23,low
+U102352,13,low
+U102353,90,very good
+U102354,30,low
+U102355,8,low
+U102356,31,low
+U102357,63,good
+U102358,14,low
+U102359,90,very good
+U102360,37,medium
+U102361,56,medium
+U102362,92,very good
+U102363,16,low
+U102364,60,good
+U102365,19,low
+U102366,47,medium
+U102367,38,medium
+U102368,30,low
+U102369,38,medium
+U102370,44,medium
+U102371,78,good
+U102372,88,very good
+U102373,69,good
+U102374,87,very good
+U102375,91,very good
+U102376,27,low
+U102377,6,low
+U102378,35,medium
+U102379,30,low
+U102380,94,very good
+U102381,67,good
+U102382,94,very good
+U102383,6,low
+U102384,11,low
+U102385,65,good
+U102386,11,low
+U102387,59,medium
+U102388,41,medium
+U102389,67,good
+U102390,93,very good
+U102391,93,very good
+U102392,53,medium
+U102393,76,good
+U102394,35,medium
+U102395,47,medium
+U102396,54,medium
+U102397,78,good
+U102398,66,good
+U102399,9,low
+U102400,93,very good
+U102401,28,low
+U102402,72,good
+U102403,21,low
+U102404,22,low
+U102405,40,medium
+U102406,22,low
+U102407,49,medium
+U102408,7,low
+U102409,35,medium
+U102410,28,low
+U102411,80,very good
+U102412,63,good
+U102413,80,very good
+U102414,58,medium
+U102415,35,medium
+U102416,25,low
+U102417,27,low
+U102418,49,medium
+U102419,33,low
+U102420,48,medium
+U102421,21,low
+U102422,88,very good
+U102423,55,medium
+U102424,39,medium
+U102425,33,low
+U102426,22,low
+U102427,17,low
+U102428,12,low
+U102429,54,medium
+U102430,91,very good
+U102431,63,good
+U102432,4,low
+U102433,89,very good
+U102434,66,good
+U102435,62,good
+U102436,51,medium
+U102437,74,good
+U102438,29,low
+U102439,43,medium
+U102440,33,low
+U102441,92,very good
+U102442,7,low
+U102443,16,low
+U102444,4,low
+U102445,64,good
+U102446,47,medium
+U102447,32,low
+U102448,37,medium
+U102449,15,low
+U102450,29,low
+U102451,25,low
+U102452,33,low
+U102453,51,medium
+U102454,36,medium
+U102455,73,good
+U102456,89,very good
+U102457,68,good
+U102458,88,very good
+U102459,44,medium
+U102460,58,medium
+U102461,99,very good
+U102462,37,medium
+U102463,8,low
+U102464,77,good
+U102465,89,very good
+U102466,65,good
+U102467,89,very good
+U102468,86,very good
+U102469,16,low
+U102470,21,low
+U102471,35,medium
+U102472,31,low
+U102473,95,very good
+U102474,33,low
+U102475,77,good
+U102476,54,medium
+U102477,32,low
+U102478,3,low
+U102479,13,low
+U102480,89,very good
+U102481,88,very good
+U102482,47,medium
+U102483,40,medium
+U102484,14,low
+U102485,57,medium
+U102486,62,good
+U102487,89,very good
+U102488,15,low
+U102489,70,good
+U102490,50,medium
+U102491,23,low
+U102492,23,low
+U102493,14,low
+U102494,52,medium
+U102495,34,low
+U102496,64,good
+U102497,76,good
+U102498,18,low
+U102499,53,medium
+U102500,78,good
+U102501,22,low
+U102502,48,medium
+U102503,69,good
+U102504,28,low
+U102505,93,very good
+U102506,58,medium
+U102507,45,medium
+U102508,62,good
+U102509,3,low
+U102510,19,low
+U102511,26,low
+U102512,43,medium
+U102513,78,good
+U102514,39,medium
+U102515,62,good
+U102516,29,low
+U102517,35,medium
+U102518,65,good
+U102519,62,good
+U102520,86,very good
+U102521,31,low
+U102522,77,good
+U102523,10,low
+U102524,42,medium
+U102525,18,low
+U102526,15,low
+U102527,38,medium
+U102528,22,low
+U102529,26,low
+U102530,99,very good
+U102531,64,good
+U102532,82,very good
+U102533,93,very good
+U102534,46,medium
+U102535,47,medium
+U102536,40,medium
+U102537,16,low
+U102538,66,good
+U102539,24,low
+U102540,90,very good
+U102541,54,medium
+U102542,31,low
+U102543,82,very good
+U102544,80,very good
+U102545,71,good
+U102546,32,low
+U102547,75,good
+U102548,40,medium
+U102549,53,medium
+U102550,80,very good
+U102551,92,very good
+U102552,19,low
+U102553,93,very good
+U102554,51,medium
+U102555,48,medium
+U102556,46,medium
+U102557,65,good
+U102558,33,low
+U102559,8,low
+U102560,49,medium
+U102561,54,medium
+U102562,7,low
+U102563,56,medium
+U102564,95,very good
+U102565,75,good
+U102566,9,low
+U102567,43,medium
+U102568,76,good
+U102569,15,low
+U102570,79,good
+U102571,8,low
+U102572,26,low
+U102573,13,low
+U102574,18,low
+U102575,79,good
+U102576,12,low
+U102577,13,low
+U102578,58,medium
+U102579,68,good
+U102580,89,very good
+U102581,90,very good
+U102582,17,low
+U102583,21,low
+U102584,30,low
+U102585,19,low
+U102586,91,very good
+U102587,31,low
+U102588,87,very good
+U102589,7,low
+U102590,87,very good
+U102591,70,good
+U102592,18,low
+U102593,12,low
+U102594,72,good
+U102595,16,low
+U102596,47,medium
+U102597,56,medium
+U102598,90,very good
+U102599,68,good
+U102600,64,good
+U102601,62,good
+U102602,23,low
+U102603,29,low
+U102604,66,good
+U102605,42,medium
+U102606,18,low
+U102607,18,low
+U102608,41,medium
+U102609,59,medium
+U102610,28,low
+U102611,38,medium
+U102612,67,good
+U102613,67,good
+U102614,37,medium
+U102615,81,very good
+U102616,69,good
+U102617,88,very good
+U102618,46,medium
+U102619,78,good
+U102620,29,low
+U102621,37,medium
+U102622,61,good
+U102623,25,low
+U102624,50,medium
+U102625,82,very good
+U102626,11,low
+U102627,60,good
+U102628,17,low
+U102629,6,low
+U102630,32,low
+U102631,42,medium
+U102632,24,low
+U102633,77,good
+U102634,75,good
+U102635,71,good
+U102636,76,good
+U102637,79,good
+U102638,14,low
+U102639,41,medium
+U102640,24,low
+U102641,35,medium
+U102642,55,medium
+U102643,51,medium
+U102644,58,medium
+U102645,12,low
+U102646,61,good
+U102647,39,medium
+U102648,63,good
+U102649,95,very good
+U102650,13,low
+U102651,80,very good
+U102652,92,very good
+U102653,63,good
+U102654,43,medium
+U102655,20,low
+U102656,45,medium
+U102657,18,low
+U102658,61,good
+U102659,43,medium
+U102660,21,low
+U102661,18,low
+U102662,13,low
+U102663,64,good
+U102664,76,good
+U102665,63,good
+U102666,69,good
+U102667,31,low
+U102668,25,low
+U102669,13,low
+U102670,92,very good
+U102671,79,good
+U102672,17,low
+U102673,44,medium
+U102674,54,medium
+U102675,90,very good
+U102676,85,very good
+U102677,90,very good
+U102678,72,good
+U102679,11,low
+U102680,16,low
+U102681,77,good
+U102682,17,low
+U102683,22,low
+U102684,12,low
+U102685,77,good
+U102686,70,good
+U102687,27,low
+U102688,25,low
+U102689,13,low
+U102690,52,medium
+U102691,57,medium
+U102692,77,good
+U102693,48,medium
+U102694,35,medium
+U102695,72,good
+U102696,37,medium
+U102697,9,low
+U102698,83,very good
+U102699,92,very good
+U102700,66,good
+U102701,30,low
+U102702,26,low
+U102703,72,good
+U102704,65,good
+U102705,32,low
+U102706,39,medium
+U102707,44,medium
+U102708,56,medium
+U102709,66,good
+U102710,50,medium
+U102711,32,low
+U102712,37,medium
+U102713,13,low
+U102714,43,medium
+U102715,44,medium
+U102716,62,good
+U102717,48,medium
+U102718,82,very good
+U102719,55,medium
+U102720,11,low
+U102721,63,good
+U102722,73,good
+U102723,14,low
+U102724,92,very good
+U102725,38,medium
+U102726,74,good
+U102727,29,low
+U102728,72,good
+U102729,64,good
+U102730,43,medium
+U102731,36,medium
+U102732,69,good
+U102733,72,good
+U102734,9,low
+U102735,90,very good
+U102736,82,very good
+U102737,79,good
+U102738,79,good
+U102739,90,very good
+U102740,55,medium
+U102741,89,very good
+U102742,88,very good
+U102743,66,good
+U102744,32,low
+U102745,25,low
+U102746,26,low
+U102747,55,medium
+U102748,24,low
+U102749,43,medium
+U102750,24,low
+U102751,59,medium
+U102752,51,medium
+U102753,44,medium
+U102754,20,low
+U102755,44,medium
+U102756,21,low
+U102757,31,low
+U102758,26,low
+U102759,16,low
+U102760,96,very good
+U102761,83,very good
+U102762,15,low
+U102763,65,good
+U102764,82,very good
+U102765,91,very good
+U102766,13,low
+U102767,45,medium
+U102768,81,very good
+U102769,63,good
+U102770,93,very good
+U102771,94,very good
+U102772,97,very good
+U102773,26,low
+U102774,86,very good
+U102775,93,very good
+U102776,74,good
+U102777,38,medium
+U102778,6,low
+U102779,48,medium
+U102780,63,good
+U102781,32,low
+U102782,57,medium
+U102783,40,medium
+U102784,25,low
+U102785,16,low
+U102786,46,medium
+U102787,36,medium
+U102788,67,good
+U102789,9,low
+U102790,17,low
+U102791,29,low
+U102792,13,low
+U102793,55,medium
+U102794,59,medium
+U102795,66,good
+U102796,85,very good
+U102797,79,good
+U102798,21,low
+U102799,53,medium
+U102800,65,good
+U102801,12,low
+U102802,46,medium
+U102803,36,medium
+U102804,27,low
+U102805,94,very good
+U102806,54,medium
+U102807,17,low
+U102808,12,low
+U102809,7,low
+U102810,48,medium
+U102811,81,very good
+U102812,84,very good
+U102813,32,low
+U102814,93,very good
+U102815,76,good
+U102816,49,medium
+U102817,3,low
+U102818,92,very good
+U102819,24,low
+U102820,47,medium
+U102821,93,very good
+U102822,86,very good
+U102823,91,very good
+U102824,4,low
+U102825,12,low
+U102826,50,medium
+U102827,7,low
+U102828,81,very good
+U102829,58,medium
+U102830,49,medium
+U102831,72,good
+U102832,39,medium
+U102833,86,very good
+U102834,81,very good
+U102835,14,low
+U102836,53,medium
+U102837,36,medium
+U102838,60,good
+U102839,41,medium
+U102840,19,low
+U102841,71,good
+U102842,30,low
+U102843,67,good
+U102844,62,good
+U102845,65,good
+U102846,17,low
+U102847,63,good
+U102848,14,low
+U102849,62,good
+U102850,85,very good
+U102851,75,good
+U102852,42,medium
+U102853,40,medium
+U102854,77,good
+U102855,27,low
+U102856,9,low
+U102857,85,very good
+U102858,17,low
+U102859,91,very good
+U102860,65,good
+U102861,47,medium
+U102862,5,low
+U102863,24,low
+U102864,81,very good
+U102865,41,medium
+U102866,63,good
+U102867,61,good
+U102868,33,low
+U102869,86,very good
+U102870,93,very good
+U102871,25,low
+U102872,68,good
+U102873,95,very good
+U102874,52,medium
+U102875,47,medium
+U102876,21,low
+U102877,20,low
+U102878,64,good
+U102879,68,good
+U102880,32,low
+U102881,32,low
+U102882,82,very good
+U102883,58,medium
+U102884,22,low
+U102885,29,low
+U102886,63,good
+U102887,97,very good
+U102888,48,medium
+U102889,18,low
+U102890,17,low
+U102891,38,medium
+U102892,28,low
+U102893,25,low
+U102894,17,low
+U102895,93,very good
+U102896,92,very good
+U102897,78,good
+U102898,7,low
+U102899,43,medium
+U102900,25,low
+U102901,42,medium
+U102902,67,good
+U102903,20,low
+U102904,31,low
+U102905,26,low
+U102906,38,medium
+U102907,75,good
+U102908,38,medium
+U102909,76,good
+U102910,30,low
+U102911,48,medium
+U102912,79,good
+U102913,20,low
+U102914,72,good
+U102915,29,low
+U102916,62,good
+U102917,32,low
+U102918,1,low
+U102919,30,low
+U102920,30,low
+U102921,66,good
+U102922,76,good
+U102923,18,low
+U102924,43,medium
+U102925,92,very good
+U102926,93,very good
+U102927,32,low
+U102928,43,medium
+U102929,35,medium
+U102930,95,very good
+U102931,14,low
+U102932,49,medium
+U102933,70,good
+U102934,30,low
+U102935,70,good
+U102936,77,good
+U102937,86,very good
+U102938,72,good
+U102939,31,low
+U102940,86,very good
+U102941,61,good
+U102942,53,medium
+U102943,22,low
+U102944,82,very good
+U102945,85,very good
+U102946,90,very good
+U102947,41,medium
+U102948,28,low
+U102949,44,medium
+U102950,51,medium
+U102951,97,very good
+U102952,75,good
+U102953,7,low
+U102954,45,medium
+U102955,15,low
+U102956,36,medium
+U102957,81,very good
+U102958,68,good
+U102959,46,medium
+U102960,94,very good
+U102961,41,medium
+U102962,18,low
+U102963,77,good
+U102964,75,good
+U102965,56,medium
+U102966,56,medium
+U102967,45,medium
+U102968,40,medium
+U102969,67,good
+U102970,61,good
+U102971,88,very good
+U102972,43,medium
+U102973,6,low
+U102974,90,very good
+U102975,38,medium
+U102976,35,medium
+U102977,62,good
+U102978,96,very good
+U102979,39,medium
+U102980,76,good
+U102981,55,medium
+U102982,53,medium
+U102983,6,low
+U102984,58,medium
+U102985,23,low
+U102986,29,low
+U102987,41,medium
+U102988,45,medium
+U102989,48,medium
+U102990,9,low
+U102991,64,good
+U102992,61,good
+U102993,54,medium
+U102994,32,low
+U102995,60,good
+U102996,50,medium
+U102997,51,medium
+U102998,39,medium
+U102999,78,good
+U103000,12,low
+U103001,42,medium
+U103002,56,medium
+U103003,85,very good
+U103004,27,low
+U103005,36,medium
+U103006,80,very good
+U103007,63,good
+U103008,56,medium
+U103009,58,medium
+U103010,34,low
+U103011,50,medium
+U103012,62,good
+U103013,37,medium
+U103014,76,good
+U103015,12,low
+U103016,88,very good
+U103017,66,good
+U103018,72,good
+U103019,5,low
+U103020,17,low
+U103021,69,good
+U103022,10,low
+U103023,90,very good
+U103024,32,low
+U103025,48,medium
+U103026,93,very good
+U103027,17,low
+U103028,83,very good
+U103029,91,very good
+U103030,80,very good
+U103031,34,low
+U103032,83,very good
+U103033,40,medium
+U103034,35,medium
+U103035,73,good
+U103036,10,low
+U103037,54,medium
+U103038,12,low
+U103039,38,medium
+U103040,52,medium
+U103041,82,very good
+U103042,8,low
+U103043,66,good
+U103044,47,medium
+U103045,31,low
+U103046,33,low
+U103047,12,low
+U103048,20,low
+U103049,13,low
+U103050,64,good
+U103051,29,low
+U103052,59,medium
+U103053,51,medium
+U103054,27,low
+U103055,27,low
+U103056,81,very good
+U103057,97,very good
+U103058,61,good
+U103059,17,low
+U103060,51,medium
+U103061,22,low
+U103062,92,very good
+U103063,61,good
+U103064,15,low
+U103065,35,medium
+U103066,34,low
+U103067,64,good
+U103068,42,medium
+U103069,19,low
+U103070,90,very good
+U103071,36,medium
+U103072,65,good
+U103073,33,low
+U103074,4,low
+U103075,42,medium
+U103076,9,low
+U103077,61,good
+U103078,81,very good
+U103079,20,low
+U103080,78,good
+U103081,43,medium
+U103082,73,good
+U103083,86,very good
+U103084,30,low
+U103085,45,medium
+U103086,45,medium
+U103087,29,low
+U103088,90,very good
+U103089,39,medium
+U103090,37,medium
+U103091,97,very good
+U103092,49,medium
+U103093,28,low
+U103094,32,low
+U103095,92,very good
+U103096,53,medium
+U103097,34,low
+U103098,66,good
+U103099,22,low
+U103100,32,low
+U103101,53,medium
+U103102,95,very good
+U103103,88,very good
+U103104,12,low
+U103105,45,medium
+U103106,84,very good
+U103107,35,medium
+U103108,12,low
+U103109,9,low
+U103110,58,medium
+U103111,67,good
+U103112,28,low
+U103113,19,low
+U103114,56,medium
+U103115,4,low
+U103116,52,medium
+U103117,35,medium
+U103118,96,very good
+U103119,63,good
+U103120,78,good
+U103121,29,low
+U103122,12,low
+U103123,82,very good
+U103124,20,low
+U103125,93,very good
+U103126,28,low
+U103127,89,very good
+U103128,10,low
+U103129,63,good
+U103130,96,very good
+U103131,23,low
+U103132,74,good
+U103133,27,low
+U103134,36,medium
+U103135,92,very good
+U103136,71,good
+U103137,55,medium
+U103138,63,good
+U103139,80,very good
+U103140,68,good
+U103141,44,medium
+U103142,83,very good
+U103143,11,low
+U103144,44,medium
+U103145,17,low
+U103146,21,low
+U103147,28,low
+U103148,16,low
+U103149,50,medium
+U103150,85,very good
+U103151,31,low
+U103152,81,very good
+U103153,44,medium
+U103154,83,very good
+U103155,64,good
+U103156,56,medium
+U103157,90,very good
+U103158,97,very good
+U103159,53,medium
+U103160,25,low
+U103161,3,low
+U103162,54,medium
+U103163,57,medium
+U103164,83,very good
+U103165,76,good
+U103166,49,medium
+U103167,40,medium
+U103168,62,good
+U103169,25,low
+U103170,62,good
+U103171,88,very good
+U103172,10,low
+U103173,16,low
+U103174,33,low
+U103175,33,low
+U103176,87,very good
+U103177,83,very good
+U103178,79,good
+U103179,34,low
+U103180,46,medium
+U103181,77,good
+U103182,85,very good
+U103183,15,low
+U103184,60,good
+U103185,10,low
+U103186,44,medium
+U103187,96,very good
+U103188,8,low
+U103189,50,medium
+U103190,68,good
+U103191,20,low
+U103192,55,medium
+U103193,64,good
+U103194,24,low
+U103195,23,low
+U103196,61,good
+U103197,64,good
+U103198,57,medium
+U103199,96,very good
+U103200,80,very good
+U103201,33,low
+U103202,64,good
+U103203,34,low
+U103204,53,medium
+U103205,36,medium
+U103206,98,very good
+U103207,36,medium
+U103208,68,good
+U103209,66,good
+U103210,74,good
+U103211,76,good
+U103212,18,low
+U103213,10,low
+U103214,55,medium
+U103215,42,medium
+U103216,14,low
+U103217,63,good
+U103218,13,low
+U103219,40,medium
+U103220,84,very good
+U103221,21,low
+U103222,29,low
+U103223,25,low
+U103224,81,very good
+U103225,11,low
+U103226,25,low
+U103227,66,good
+U103228,82,very good
+U103229,86,very good
+U103230,39,medium
+U103231,1,low
+U103232,85,very good
+U103233,67,good
+U103234,56,medium
+U103235,23,low
+U103236,35,medium
+U103237,53,medium
+U103238,36,medium
+U103239,13,low
+U103240,14,low
+U103241,51,medium
+U103242,55,medium
+U103243,58,medium
+U103244,83,very good
+U103245,72,good
+U103246,66,good
+U103247,18,low
+U103248,54,medium
+U103249,9,low
+U103250,66,good
+U103251,49,medium
+U103252,93,very good
+U103253,31,low
+U103254,25,low
+U103255,10,low
+U103256,83,very good
+U103257,42,medium
+U103258,66,good
+U103259,54,medium
+U103260,67,good
+U103261,41,medium
+U103262,41,medium
+U103263,1,low
+U103264,78,good
+U103265,76,good
+U103266,11,low
+U103267,4,low
+U103268,72,good
+U103269,41,medium
+U103270,22,low
+U103271,57,medium
+U103272,35,medium
+U103273,18,low
+U103274,60,good
+U103275,64,good
+U103276,83,very good
+U103277,42,medium
+U103278,40,medium
+U103279,27,low
+U103280,25,low
+U103281,78,good
+U103282,86,very good
+U103283,41,medium
+U103284,91,very good
+U103285,23,low
+U103286,20,low
+U103287,84,very good
+U103288,76,good
+U103289,70,good
+U103290,41,medium
+U103291,3,low
+U103292,16,low
+U103293,63,good
+U103294,29,low
+U103295,84,very good
+U103296,24,low
+U103297,81,very good
+U103298,64,good
+U103299,37,medium
+U103300,21,low
+U103301,42,medium
+U103302,69,good
+U103303,58,medium
+U103304,92,very good
+U103305,91,very good
+U103306,6,low
+U103307,90,very good
+U103308,91,very good
+U103309,90,very good
+U103310,67,good
+U103311,46,medium
+U103312,30,low
+U103313,91,very good
+U103314,33,low
+U103315,79,good
+U103316,28,low
+U103317,12,low
+U103318,54,medium
+U103319,96,very good
+U103320,17,low
+U103321,63,good
+U103322,29,low
+U103323,79,good
+U103324,26,low
+U103325,79,good
+U103326,94,very good
+U103327,19,low
+U103328,64,good
+U103329,44,medium
+U103330,49,medium
+U103331,56,medium
+U103332,27,low
+U103333,93,very good
+U103334,64,good
+U103335,34,low
+U103336,96,very good
+U103337,88,very good
+U103338,60,good
+U103339,29,low
+U103340,86,very good
+U103341,60,good
+U103342,21,low
+U103343,74,good
+U103344,48,medium
+U103345,52,medium
+U103346,49,medium
+U103347,9,low
+U103348,40,medium
+U103349,43,medium
+U103350,13,low
+U103351,77,good
+U103352,56,medium
+U103353,27,low
+U103354,4,low
+U103355,9,low
+U103356,61,good
+U103357,81,very good
+U103358,62,good
+U103359,86,very good
+U103360,85,very good
+U103361,18,low
+U103362,47,medium
+U103363,24,low
+U103364,22,low
+U103365,41,medium
+U103366,95,very good
+U103367,11,low
+U103368,8,low
+U103369,42,medium
+U103370,24,low
+U103371,19,low
+U103372,70,good
+U103373,58,medium
+U103374,47,medium
+U103375,79,good
+U103376,89,very good
+U103377,73,good
+U103378,45,medium
+U103379,73,good
+U103380,93,very good
+U103381,57,medium
+U103382,98,very good
+U103383,82,very good
+U103384,56,medium
+U103385,60,good
+U103386,73,good
+U103387,33,low
+U103388,64,good
+U103389,22,low
+U103390,53,medium
+U103391,21,low
+U103392,47,medium
+U103393,50,medium
+U103394,45,medium
+U103395,92,very good
+U103396,59,medium
+U103397,44,medium
+U103398,75,good
+U103399,57,medium
+U103400,98,very good
+U103401,85,very good
+U103402,42,medium
+U103403,16,low
+U103404,72,good
+U103405,88,very good
+U103406,43,medium
+U103407,81,very good
+U103408,75,good
+U103409,77,good
+U103410,42,medium
+U103411,86,very good
+U103412,42,medium
+U103413,28,low
+U103414,44,medium
+U103415,55,medium
+U103416,23,low
+U103417,39,medium
+U103418,70,good
+U103419,66,good
+U103420,65,good
+U103421,79,good
+U103422,41,medium
+U103423,39,medium
+U103424,35,medium
+U103425,80,very good
+U103426,7,low
+U103427,47,medium
+U103428,79,good
+U103429,17,low
+U103430,35,medium
+U103431,39,medium
+U103432,52,medium
+U103433,36,medium
+U103434,45,medium
+U103435,77,good
+U103436,21,low
+U103437,40,medium
+U103438,15,low
+U103439,79,good
+U103440,45,medium
+U103441,47,medium
+U103442,56,medium
+U103443,47,medium
+U103444,7,low
+U103445,33,low
+U103446,29,low
+U103447,67,good
+U103448,65,good
+U103449,39,medium
+U103450,51,medium
+U103451,55,medium
+U103452,54,medium
+U103453,54,medium
+U103454,80,very good
+U103455,93,very good
+U103456,83,very good
+U103457,83,very good
+U103458,92,very good
+U103459,14,low
+U103460,58,medium
+U103461,35,medium
+U103462,79,good
+U103463,21,low
+U103464,63,good
+U103465,64,good
+U103466,28,low
+U103467,44,medium
+U103468,82,very good
+U103469,34,low
+U103470,95,very good
+U103471,56,medium
+U103472,67,good
+U103473,67,good
+U103474,46,medium
+U103475,70,good
+U103476,78,good
+U103477,87,very good
+U103478,33,low
+U103479,9,low
+U103480,55,medium
+U103481,47,medium
+U103482,36,medium
+U103483,74,good
+U103484,54,medium
+U103485,14,low
+U103486,31,low
+U103487,42,medium
+U103488,40,medium
+U103489,49,medium
+U103490,45,medium
+U103491,30,low
+U103492,37,medium
+U103493,44,medium
+U103494,19,low
+U103495,46,medium
+U103496,34,low
+U103497,75,good
+U103498,31,low
+U103499,38,medium
+U103500,30,low
+U103501,96,very good
+U103502,71,good
+U103503,61,good
+U103504,29,low
+U103505,78,good
+U103506,75,good
+U103507,38,medium
+U103508,63,good
+U103509,30,low
+U103510,78,good
+U103511,17,low
+U103512,58,medium
+U103513,26,low
+U103514,79,good
+U103515,11,low
+U103516,39,medium
+U103517,13,low
+U103518,68,good
+U103519,83,very good
+U103520,53,medium
+U103521,64,good
+U103522,75,good
+U103523,54,medium
+U103524,91,very good
+U103525,38,medium
+U103526,91,very good
+U103527,81,very good
+U103528,16,low
+U103529,34,low
+U103530,71,good
+U103531,17,low
+U103532,28,low
+U103533,50,medium
+U103534,55,medium
+U103535,77,good
+U103536,42,medium
+U103537,35,medium
+U103538,60,good
+U103539,81,very good
+U103540,26,low
+U103541,19,low
+U103542,44,medium
+U103543,86,very good
+U103544,86,very good
+U103545,18,low
+U103546,73,good
+U103547,84,very good
+U103548,67,good
+U103549,50,medium
+U103550,62,good
+U103551,48,medium
+U103552,86,very good
+U103553,59,medium
+U103554,29,low
+U103555,30,low
+U103556,87,very good
+U103557,84,very good
+U103558,45,medium
+U103559,89,very good
+U103560,27,low
+U103561,97,very good
+U103562,91,very good
+U103563,95,very good
+U103564,65,good
+U103565,63,good
+U103566,18,low
+U103567,24,low
+U103568,27,low
+U103569,50,medium
+U103570,69,good
+U103571,45,medium
+U103572,56,medium
+U103573,9,low
+U103574,71,good
+U103575,80,very good
+U103576,24,low
+U103577,20,low
+U103578,13,low
+U103579,73,good
+U103580,15,low
+U103581,87,very good
+U103582,76,good
+U103583,15,low
+U103584,11,low
+U103585,5,low
+U103586,84,very good
+U103587,32,low
+U103588,55,medium
+U103589,67,good
+U103590,48,medium
+U103591,53,medium
+U103592,31,low
+U103593,79,good
+U103594,92,very good
+U103595,65,good
+U103596,26,low
+U103597,70,good
+U103598,28,low
+U103599,82,very good
+U103600,36,medium
+U103601,45,medium
+U103602,8,low
+U103603,23,low
+U103604,27,low
+U103605,41,medium
+U103606,77,good
+U103607,63,good
+U103608,83,very good
+U103609,26,low
+U103610,10,low
+U103611,70,good
+U103612,65,good
+U103613,63,good
+U103614,36,medium
+U103615,78,good
+U103616,88,very good
+U103617,10,low
+U103618,93,very good
+U103619,16,low
+U103620,33,low
+U103621,15,low
+U103622,54,medium
+U103623,37,medium
+U103624,85,very good
+U103625,54,medium
+U103626,49,medium
+U103627,81,very good
+U103628,92,very good
+U103629,94,very good
+U103630,74,good
+U103631,76,good
+U103632,46,medium
+U103633,85,very good
+U103634,86,very good
+U103635,67,good
+U103636,34,low
+U103637,13,low
+U103638,98,very good
+U103639,93,very good
+U103640,83,very good
+U103641,92,very good
+U103642,5,low
+U103643,77,good
+U103644,4,low
+U103645,32,low
+U103646,61,good
+U103647,78,good
+U103648,45,medium
+U103649,66,good
+U103650,8,low
+U103651,11,low
+U103652,53,medium
+U103653,96,very good
+U103654,3,low
+U103655,20,low
+U103656,32,low
+U103657,64,good
+U103658,51,medium
+U103659,17,low
+U103660,74,good
+U103661,16,low
+U103662,27,low
+U103663,12,low
+U103664,28,low
+U103665,28,low
+U103666,35,medium
+U103667,16,low
+U103668,37,medium
+U103669,2,low
+U103670,62,good
+U103671,5,low
+U103672,61,good
+U103673,33,low
+U103674,64,good
+U103675,24,low
+U103676,94,very good
+U103677,58,medium
+U103678,58,medium
+U103679,37,medium
+U103680,26,low
+U103681,54,medium
+U103682,34,low
+U103683,82,very good
+U103684,76,good
+U103685,67,good
+U103686,7,low
+U103687,4,low
+U103688,64,good
+U103689,53,medium
+U103690,17,low
+U103691,62,good
+U103692,83,very good
+U103693,31,low
+U103694,66,good
+U103695,92,very good
+U103696,37,medium
+U103697,8,low
+U103698,13,low
+U103699,42,medium
+U103700,20,low
+U103701,83,very good
+U103702,20,low
+U103703,35,medium
+U103704,89,very good
+U103705,35,medium
+U103706,55,medium
+U103707,49,medium
+U103708,50,medium
+U103709,88,very good
+U103710,42,medium
+U103711,27,low
+U103712,4,low
+U103713,11,low
+U103714,72,good
+U103715,70,good
+U103716,7,low
+U103717,25,low
+U103718,12,low
+U103719,33,low
+U103720,41,medium
+U103721,19,low
+U103722,86,very good
+U103723,27,low
+U103724,36,medium
+U103725,5,low
+U103726,45,medium
+U103727,84,very good
+U103728,60,good
+U103729,30,low
+U103730,33,low
+U103731,53,medium
+U103732,93,very good
+U103733,6,low
+U103734,89,very good
+U103735,31,low
+U103736,27,low
+U103737,69,good
+U103738,23,low
+U103739,76,good
+U103740,59,medium
+U103741,64,good
+U103742,68,good
+U103743,77,good
+U103744,14,low
+U103745,27,low
+U103746,78,good
+U103747,4,low
+U103748,20,low
+U103749,15,low
+U103750,67,good
+U103751,26,low
+U103752,70,good
+U103753,43,medium
+U103754,59,medium
+U103755,77,good
+U103756,18,low
+U103757,92,very good
+U103758,49,medium
+U103759,26,low
+U103760,19,low
+U103761,78,good
+U103762,78,good
+U103763,11,low
+U103764,23,low
+U103765,57,medium
+U103766,59,medium
+U103767,84,very good
+U103768,19,low
+U103769,61,good
+U103770,85,very good
+U103771,13,low
+U103772,76,good
+U103773,39,medium
+U103774,79,good
+U103775,31,low
+U103776,78,good
+U103777,81,very good
+U103778,22,low
+U103779,40,medium
+U103780,14,low
+U103781,9,low
+U103782,80,very good
+U103783,71,good
+U103784,45,medium
+U103785,41,medium
+U103786,24,low
+U103787,40,medium
+U103788,73,good
+U103789,16,low
+U103790,88,very good
+U103791,32,low
+U103792,60,good
+U103793,50,medium
+U103794,79,good
+U103795,40,medium
+U103796,97,very good
+U103797,26,low
+U103798,28,low
+U103799,73,good
+U103800,76,good
+U103801,89,very good
+U103802,44,medium
+U103803,57,medium
+U103804,59,medium
+U103805,79,good
+U103806,48,medium
+U103807,42,medium
+U103808,37,medium
+U103809,64,good
+U103810,57,medium
+U103811,76,good
+U103812,89,very good
+U103813,64,good
+U103814,56,medium
+U103815,58,medium
+U103816,51,medium
+U103817,28,low
+U103818,43,medium
+U103819,8,low
+U103820,28,low
+U103821,5,low
+U103822,69,good
+U103823,87,very good
+U103824,39,medium
+U103825,96,very good
+U103826,41,medium
+U103827,65,good
+U103828,41,medium
+U103829,63,good
+U103830,39,medium
+U103831,37,medium
+U103832,83,very good
+U103833,24,low
+U103834,42,medium
+U103835,80,very good
+U103836,24,low
+U103837,73,good
+U103838,10,low
+U103839,80,very good
+U103840,31,low
+U103841,69,good
+U103842,90,very good
+U103843,81,very good
+U103844,71,good
+U103845,38,medium
+U103846,2,low
+U103847,48,medium
+U103848,25,low
+U103849,78,good
+U103850,62,good
+U103851,15,low
+U103852,29,low
+U103853,51,medium
+U103854,61,good
+U103855,44,medium
+U103856,60,good
+U103857,75,good
+U103858,52,medium
+U103859,78,good
+U103860,93,very good
+U103861,91,very good
+U103862,30,low
+U103863,54,medium
+U103864,96,very good
+U103865,65,good
+U103866,62,good
+U103867,12,low
+U103868,45,medium
+U103869,53,medium
+U103870,94,very good
+U103871,80,very good
+U103872,51,medium
+U103873,75,good
+U103874,40,medium
+U103875,19,low
+U103876,7,low
+U103877,59,medium
+U103878,19,low
+U103879,76,good
+U103880,36,medium
+U103881,44,medium
+U103882,89,very good
+U103883,45,medium
+U103884,68,good
+U103885,9,low
+U103886,47,medium
+U103887,60,good
+U103888,13,low
+U103889,38,medium
+U103890,8,low
+U103891,47,medium
+U103892,79,good
+U103893,2,low
+U103894,37,medium
+U103895,75,good
+U103896,99,very good
+U103897,26,low
+U103898,82,very good
+U103899,56,medium
+U103900,15,low
+U103901,63,good
+U103902,90,very good
+U103903,50,medium
+U103904,92,very good
+U103905,12,low
+U103906,73,good
+U103907,74,good
+U103908,72,good
+U103909,63,good
+U103910,23,low
+U103911,68,good
+U103912,4,low
+U103913,96,very good
+U103914,21,low
+U103915,63,good
+U103916,69,good
+U103917,62,good
+U103918,9,low
+U103919,12,low
+U103920,22,low
+U103921,96,very good
+U103922,97,very good
+U103923,35,medium
+U103924,97,very good
+U103925,53,medium
+U103926,67,good
+U103927,93,very good
+U103928,4,low
+U103929,71,good
+U103930,24,low
+U103931,46,medium
+U103932,38,medium
+U103933,89,very good
+U103934,14,low
+U103935,49,medium
+U103936,14,low
+U103937,59,medium
+U103938,45,medium
+U103939,20,low
+U103940,57,medium
+U103941,39,medium
+U103942,12,low
+U103943,30,low
+U103944,57,medium
+U103945,84,very good
+U103946,7,low
+U103947,38,medium
+U103948,48,medium
+U103949,87,very good
+U103950,92,very good
+U103951,77,good
+U103952,12,low
+U103953,43,medium
+U103954,75,good
+U103955,72,good
+U103956,62,good
+U103957,96,very good
+U103958,86,very good
+U103959,53,medium
+U103960,74,good
+U103961,95,very good
+U103962,33,low
+U103963,88,very good
+U103964,76,good
+U103965,77,good
+U103966,66,good
+U103967,75,good
+U103968,48,medium
+U103969,64,good
+U103970,84,very good
+U103971,71,good
+U103972,22,low
+U103973,16,low
+U103974,69,good
+U103975,83,very good
+U103976,67,good
+U103977,55,medium
+U103978,58,medium
+U103979,46,medium
+U103980,94,very good
+U103981,89,very good
+U103982,60,good
+U103983,93,very good
+U103984,88,very good
+U103985,56,medium
+U103986,12,low
+U103987,5,low
+U103988,9,low
+U103989,59,medium
+U103990,12,low
+U103991,34,low
+U103992,13,low
+U103993,5,low
+U103994,26,low
+U103995,43,medium
+U103996,67,good
+U103997,62,good
+U103998,8,low
+U103999,72,good
