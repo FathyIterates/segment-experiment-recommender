@@ -6,6 +6,8 @@ An LLM agent that turns trial, enrichment, propensity, product, sales and lifecy
 
 The design rule: **code does the math, the LLM does the reasoning, a person makes the call.**
 
+**Full write-up:** [design, human review points and results (PDF)](writeup.pdf)
+
 ## Run the demo
 
 Click **Open in Colab** above. The notebook pulls this repo, so there is nothing to download. Every step runs without an API key except the live agent call; for that, add your own Anthropic API key in Colab Secrets as `ANTHROPIC_API_KEY`.
