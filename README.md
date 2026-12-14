@@ -1,8 +1,14 @@
 # Segment and Experiment Recommender
 
+[![Open the demo in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FathyIterates/segment-experiment-recommender/blob/main/Recommender_Demo.ipynb)
+
 An LLM agent that turns trial, enrichment, propensity, product, sales and lifecycle data into segment recommendations and a ranked experiment backlog for a sales-led B2B SaaS free trial. Built on synthetic data for a fictional company, DadosPoesia (ETL and analytics, AI governance, AI agent builder; 14-day trial; conversion happens when Sales creates an opportunity).
 
 The design rule: **code does the math, the LLM does the reasoning, a person makes the call.**
+
+## Run the demo
+
+Click **Open in Colab** above. The notebook pulls this repo, so there is nothing to download. Every step runs without an API key except the live agent call; for that, add your own Anthropic API key in Colab Secrets as `ANTHROPIC_API_KEY`.
 
 ## How it runs
 
@@ -60,6 +66,7 @@ prompts/system_prompt.md agent instructions and hard rules
 prompts/playbook.md      plays by segment and experiment rules (team-owned)
 output/summary.json      analysis output the LLM reads
 output/recommendations.md live sample run
+Recommender_Demo.ipynb   step-by-step demo notebook (Colab)
 ```
 
 All data is fabricated. DadosPoesia is not a real company.
